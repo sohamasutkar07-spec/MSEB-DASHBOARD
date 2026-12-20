@@ -1,0 +1,7 @@
+metric,rows_checked,max_abs_diff,rows_off_by_0.01pp
+pct_Collection_Efficiency,148,9.947598300641403e-14,0
+pct_Billing_Efficiency,148,4.263256414560601e-14,0
+pct_Dist_Loss,148,3.8191672047105385e-14,0
+pct_LT_Loss,148,3.907985046680551e-14,0
+pct_AT_C_Loss,148,5.3734794391857577e-14,0
+Total_Ag_sale = Metered + Unmetered,149,2.2737367544323206e-13,0

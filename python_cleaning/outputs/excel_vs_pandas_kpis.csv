@@ -1,0 +1,8 @@
+kpi,excel_dashboard,pandas_simple_avg_of_divisions,pandas_state_level_from_totals,note
+Avg AT&C loss %,21.509881186532997,21.550555257951448,15.490118616602633,Excel average included the MSEDCL total row
+Avg billing efficiency %,83.9847674425101,83.97615373287513,85.25959646848267,
+Avg LT loss %,20.089335156798185,20.0807712057238,21.356799915807546,
+Total collection Rs Cr,169395.73619657807,,84697.86809828901,Excel SUM counted the total row too (x2)
+Total input MUs,286213.4897063545,,143106.74485317722,Excel SUM counted the total row too (x2)
+Ahmednagar circle collection eff %,77.79263752925017,,82.12650834888174,Excel pivot averaged division %; Pandas uses circle collection / demand
+Akola circle collection eff %,95.39348246535819,,96.68275138259207,Excel pivot averaged division %; Pandas uses circle collection / demand
