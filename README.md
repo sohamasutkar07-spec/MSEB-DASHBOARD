@@ -14,6 +14,7 @@ This repository contains an MSEB-themed Excel dashboard archive and screenshots 
 - [Dashboard screenshot 1](Screenshot%202026-06-03%20135605.png)
 - [Dashboard screenshot 2](Screenshot%202026-06-03%20135802.png)
 - [Pandas cleaning script and outputs](python_cleaning/)
+- [Resume bullets with corrected figures](docs/RESUME_BULLETS.md)
 
 ## Data cleaning in Python
 
