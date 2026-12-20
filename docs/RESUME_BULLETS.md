@@ -6,10 +6,10 @@ These figures come from the Pandas rebuild in [`python_cleaning/`](../python_cle
 
 **MSEB Power Loss & Collection Performance Dashboard** | *Advanced Excel, Python (Pandas), GenAI*
 
-- Rebuilt the cleaning of MSEDCL division data in Pandas (149 divisions, 45 circles, 4 regions) and caught that the Excel KPI cards counted the state total row, doubling total collection and input energy.
+- Redid the cleaning in Pandas (149 divisions, 45 circles, 4 regions) and caught Excel KPI cards double-counting the state total.
 - Flagged the weakest division, Karjat (R), at 57.6% AT&C loss against a 15.5% state level computed from totals.
 - Exposed a 14.6-point gap in collection efficiency: Ahmednagar circle collected 82.1% of demand vs 96.7% in Akola.
-- Built an interactive Excel dashboard with PivotTables, slicers and KPI cards comparing billing efficiency (85.3%) and LT loss (21.4%), and recommended targeted collection drives.
+- Built a slicer-driven Excel dashboard on billing efficiency (85.3%) and LT loss (21.4%) and recommended collection drives.
 
 ## What changed from the earlier bullets
 
