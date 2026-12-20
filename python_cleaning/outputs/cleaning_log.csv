@@ -1,0 +1,15 @@
+step,detail,rows_affected
+load,read sheet 'Data' from Mseb excel dashboard.zip,156
+drop_junk_rows,blank rows and stray text notes below the table,6
+split_total_row,MSEDCL state total row moved out of the division table,1
+clean_text,Maharashtra_Region: trimmed spaces / fixed bracket and dash spacing,0
+clean_text,District: trimmed spaces / fixed bracket and dash spacing,2
+clean_text,Region: trimmed spaces / fixed bracket and dash spacing,0
+clean_text,Zone: trimmed spaces / fixed bracket and dash spacing,0
+clean_text,Circle: trimmed spaces / fixed bracket and dash spacing,24
+clean_text,Division: trimmed spaces / fixed bracket and dash spacing,112
+flag_duplicates,Sr_No repeated (12 used twice); re-numbered as row_id,2
+flag_duplicates,Division_Code shared by several divisions (673 x3),3
+check_duplicates,duplicate division names after cleaning,0
+flag_inactive,divisions with 0 input MUs (no loss metrics),1
+flag_aggregate,row that aggregates a whole circle (Bhiwandi),1

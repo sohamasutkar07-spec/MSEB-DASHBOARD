@@ -6,13 +6,20 @@
 
 This repository contains an MSEB-themed Excel dashboard archive and screenshots of the dashboard. The screenshots provide a visual preview; the workbook archive is included for reviewers who want to inspect the underlying dashboard.
 
-> **Scope note:** The repository currently contains an Excel dashboard ZIP and screenshots. This README therefore describes it as an Excel dashboard project; it does not claim that SQL, Python, or Power BI were used for this specific project.
+> **Scope note:** The dashboard itself is built in Excel. The data cleaning has also been redone in Python (Pandas) in [`python_cleaning/`](python_cleaning/), so it is repeatable and checked rather than Excel-only.
 
 ## Files
 
 - [Excel dashboard archive](Mseb%20excel%20dashboard.zip)
 - [Dashboard screenshot 1](Screenshot%202026-06-03%20135605.png)
 - [Dashboard screenshot 2](Screenshot%202026-06-03%20135802.png)
+- [Pandas cleaning script and outputs](python_cleaning/)
+
+## Data cleaning in Python
+
+`python_cleaning/mseb_cleaning.py` reads the raw sheet from the workbook, drops blank and note rows, moves the MSEDCL state total row out of the division table, trims and standardises 112 division and 24 circle names, flags duplicate IDs and inactive divisions, recomputes every loss and efficiency % from the raw figures, and reconciles all divisions to the state total. It writes clean division, circle and region tables to `python_cleaning/outputs/`.
+
+What it caught: the Excel KPI cards counted the state total row along with the divisions, so total collection and input energy showed double, and the circle collection figures averaged division percentages instead of dividing collection by demand. See [python_cleaning/README.md](python_cleaning/README.md) for the before and after.
 
 ## Dashboard preview
 
